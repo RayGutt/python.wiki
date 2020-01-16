@@ -63,3 +63,30 @@ Write tests for your code. when you modify your code, use those tests to check t
 
 
 
+# Notes from https://www.w3resource.com/python-exercises
+
+```python
+# Print Python version
+import sys
+print(sys.version)
+print(sys.version_info)
+```
+
+```python
+# Print the current date
+import datetime
+print(datetime.datetime.now())
+
+# To format the date, use the strftime() method:
+now = datetime.datetime.now()
+print(now.strftime("%Y-%m-%d %H:%M:%S"))
+
+```
+
+```python
+# Accepts the radius of a circle from the user and compute the area
+radius = input("Please enter the radius of the circle: ")
+area = 2 * 3.1415 * radius
+print(f"The area : {area}")
+```
+
